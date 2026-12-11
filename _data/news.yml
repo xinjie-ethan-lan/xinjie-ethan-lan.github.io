@@ -1,0 +1,18 @@
+# News shown on the home page, newest first. The 5 most recent items are shown.
+# Each item: date (any text, e.g. "Dec 2026") and text (Markdown allowed, including links).
+# PLACEHOLDER ITEMS below: replace them with real news before relying on them.
+
+- date: "Dec 2026"
+  text: "[Placeholder] Our paper on *Topic A* was accepted to *Conference/Journal*. [Paper](#)"
+
+- date: "Nov 2026"
+  text: "[Placeholder] I gave an invited talk on *Topic B* at *Venue*."
+
+- date: "Sep 2026"
+  text: "[Placeholder] The STAIR Group welcomes new student members."
+
+- date: "Aug 2026"
+  text: "[Placeholder] I am teaching *Statistical Foundation of Generative AI* (DSCI 420 / STAT 420 / 626) this semester."
+
+- date: "Jun 2026"
+  text: "[Placeholder] Short news item with a [link](#)."

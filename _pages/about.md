@@ -16,3 +16,11 @@ Recently, I have been very interested in the following research topics:
 - Optimizing Transformers for spatial-temporal forecasting to improve extreme weather resiliency. 
 - Improving image style transfer based on distribution matching and Fourier theory.
 - Improving domain generalization based on information theory.
+
+## News
+
+<ul class="news-list">
+{% for item in site.data.news limit: 5 %}
+  <li><strong>{{ item.date }}</strong>: {{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+{% endfor %}
+</ul>
