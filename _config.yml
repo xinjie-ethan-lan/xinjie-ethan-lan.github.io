@@ -22,10 +22,10 @@ repository               : "academicpages/academicpages.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "XinjieLan.png"
+  avatar           : "XinjieLan.jpg"
   name             : "Xinjie Lan"
-  chinesename      : "兰 新杰"
-  pronouns         : "he/his/him"  
+  chinesename      : "兰新杰"
+  pronouns         : "he/him"  
   bio              : "Assistant Teaching Professor"
   location         : "Houston"
   employer         : "Rice University"
