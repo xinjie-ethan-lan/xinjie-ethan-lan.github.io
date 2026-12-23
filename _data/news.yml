@@ -1,4 +1,4 @@
-# News shown on the home page, newest first. All items are shown.
+# News, newest first. The home page shows the 5 most recent items; the News page (/news/) shows all of them.
 # Each item: date (any text, e.g. "Dec 2026") and text (Markdown allowed, including links).
 
 - date: "Dec 2026"
