@@ -2,13 +2,19 @@
 # Each item: date (any text, e.g. "Dec 2026") and text (Markdown allowed, including links).
 
 - date: "Dec 2026"
-  text: "**[Mentoring]** Congrats to my mentees for winning first and second place at the D2K Showcase! One project is about [cyclone gensis analysis](https://www.youtube.com/watch?v=dYvMHrVEUEA) based on deep surivival models, and another project is about [molecular structure analysis](https://www.youtube.com/watch?v=LwBnGP_Cok0) based on contrastive learning. Big thanks to the collaborators/sponsors [Dr. Gori](https://profiles.rice.edu/faculty/avantika-gori) and [Dr. Kwon](https://www.bckwon.com/)"
+  text: "**[Mentoring]** Congrats to my mentees for winning first and second place at the D2K Showcase! One project is about [cyclone gensis analysis](https://www.youtube.com/watch?v=dYvMHrVEUEA) based on deep surivival models, and another project is about [molecular structure analysis](https://www.youtube.com/watch?v=LwBnGP_Cok0) based on contrastive learning. Big thanks to the collaborators/sponsors [Dr. Gori](https://profiles.rice.edu/faculty/avantika-gori) and [Dr. Kwon](https://www.bckwon.com/)."
   
 - date: "Nov 2026"
-  text: "**[STAIR]** Welcome [Michelle Cai](https://profiles.rice.edu/student/michelle-cai) to the STAIR Group!"
+  text: "**[STAIR]** Welcome [**Michelle Cai**](https://profiles.rice.edu/student/michelle-cai) to the STAIR Group!"
 
 - date: "Oct 2026"
   text: '**[Research]** Our paper "Beyond Scaling: Bayesian Temporal Inductive Bias for Time-Series Foundation Model Adaptation" was accepted to the IEEE ICDM Workshop on Large Models for Time Series Data Mining! Congrats to Yunbo, Leheng, and Yunli!' 
 
 - date: "Aug 2026"
   text: "**[Teaching]** I launched the new course *Statistical Foundation of Generative AI* ([DSCI/STAT 420/626](https://courses.rice.edu/courses/courses/!SWKSCAT.cat?p_action=COURSE&p_term=202710&p_crn=16603)) this semester."
+
+- date: "May 2026"
+  text: "**[Teaching]** Welcome **Leheng Zhou** to the STAIR Group as a summer research intern!"
+
+- date: "Dec 2025"
+  text: "**[Teaching]** Welcome [**Yunbo Mei**](https://www.linkedin.com/in/yunbo-mei-181313232/) to the STAIR Group!"
