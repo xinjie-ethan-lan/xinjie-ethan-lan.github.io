@@ -3,16 +3,13 @@
 # PLACEHOLDER ITEMS below: replace them with real news before relying on them.
 
 - date: "Dec 2026"
-  text: "[Placeholder] Our paper on *Topic A* was accepted to *Conference/Journal*. [Paper](#)"
+  text: "[Team] Weclome Michelle Cai to join the STAIR Group!
 
 - date: "Nov 2026"
-  text: "[Placeholder] I gave an invited talk on *Topic B* at *Venue*."
+  text: "[Team] Weclome Michelle Cai to join the STAIR Group!
 
-- date: "Sep 2026"
-  text: "[Placeholder] The STAIR Group welcomes new student members."
+- date: "Oct 2026"
+  text: "[Research] Our paper "Beyond Scaling: Bayesian Temporal Inductive Bias for Time-Series Foundation Model Adaptation" was accepted to the IEEE ICDM Large Models for Time Series Data Mining Workshop!
 
 - date: "Aug 2026"
-  text: "[Placeholder] I am teaching *Statistical Foundation of Generative AI* (DSCI 420 / STAT 420 / 626) this semester."
-
-- date: "Jun 2026"
-  text: "[Placeholder] Short news item with a [link](#)."
+  text: "[Teaching] I launch the course course *Statistical Foundation of Generative AI* (DSCI/STAT 420/626) this semester."
