@@ -2,13 +2,13 @@
 # Each item: date (any text, e.g. "Dec 2026") and text (Markdown allowed, including links).
 
 - date: "Nov 2026"
-  text: "[Mentoring] Congrualtions to the students I mentored won the first and second place in the D2K Showcase."
+  text: "[**Mentoring**] Congrualtions to the students I mentored won the first and second place in the D2K Showcase."
   
 - date: "Dec 2026"
-  text: "[Team] Welcome [Michelle Cai](https://profiles.rice.edu/student/michelle-cai) to the STAIR Group!"
+  text: "[**Team**] Welcome [Michelle Cai](https://profiles.rice.edu/student/michelle-cai) to the STAIR Group!"
 
 - date: "Oct 2026"
-  text: '[Research] Our paper "Beyond Scaling: Bayesian Temporal Inductive Bias for Time-Series Foundation Model Adaptation" was accepted to the IEEE ICDM Workshop on Large Models for Time Series Data Mining!'
+  text: '[**Research**] Our paper "Beyond Scaling: Bayesian Temporal Inductive Bias for Time-Series Foundation Model Adaptation" was accepted to the IEEE ICDM Workshop on Large Models for Time Series Data Mining!'
 
 - date: "Aug 2026"
-  text: "[Teaching] I launched the course *Statistical Foundation of Generative AI* (DSCI/STAT 420/626) this semester."
+  text: "**[Teaching]** I launched the course *Statistical Foundation of Generative AI* (DSCI/STAT 420/626) this semester."
