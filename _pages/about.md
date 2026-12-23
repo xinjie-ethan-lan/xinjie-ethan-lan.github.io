@@ -11,7 +11,7 @@ I am an assistant teaching professor in the [Data to Knowledge Lab](https://d2k.
 ## News
 
 <ul class="news-list">
-{% for item in site.data.news limit: 5 %}
+{% for item in site.data.news %}
   <li><strong>{{ item.date }}</strong>: {{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
 {% endfor %}
 </ul>
